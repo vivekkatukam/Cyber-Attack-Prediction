@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/KDDTrain+.txt
+data/KDDTest+.txt
+.venv/
